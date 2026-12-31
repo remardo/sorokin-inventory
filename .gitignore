@@ -4,3 +4,6 @@ dist/
 *.local
 sample-inventory.pdf
 design-populated.png
+
+!public/blog/
+!public/blog/**
